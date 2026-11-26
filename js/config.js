@@ -21,6 +21,7 @@ window.SITE_CONFIG = {
     hero: "assets/images/hero-asian-table.jpg",
     ramen: "assets/images/ramen-chicken.jpg",
     springRolls: "assets/images/fruehlingsrollen.jpg",
+    aboutSushi: "assets/images/sushi-platte.webp",
     udon: "assets/images/udon.jpg",
     curry: "assets/images/thai-curry.jpg"
   }
